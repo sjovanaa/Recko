@@ -1,0 +1,141 @@
+.body {
+    font-family: 'Roboto',sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+.navbar{
+  height: 70px;
+}
+
+
+.navbar-brand-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: 700;       
+  font-size: 2rem;        
+  letter-spacing: 1px;    
+  color: inherit;        
+}
+
+.td-letter {
+  width: 20px;
+  height: 60px;
+  background-color: #c9e0c9;
+  border: 2px solid;
+  border-color: #e8ece7;
+  font-weight: bold;
+  text-align: center;
+  vertical-align: middle;
+  border-radius: 2px;
+}
+.table-words{
+  border-collapse: separate;
+  border-spacing: 10px;          
+  margin: 20px auto;
+  width: 90%;    
+  height: 90%;               
+  text-align: center;
+}
+
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 30px auto;          
+  width: 80%;               
+  max-width: 800px;
+  flex-wrap: wrap;
+}
+
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  justify-content: center;
+}
+
+
+.key {
+  flex: 1;                    
+  min-width: 35px;
+  height: 40px;
+  background-color: #c8e6c9;
+  border: 2px solid #198754;
+  border-radius: 3px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s;
+  height: auto;
+}
+
+.key:active {
+  transform: scale(0.95);
+}
+
+
+.key.special {
+  flex:2;
+  width: 80px;
+  background-color: #a5d6a7;
+}
+
+.instructions {
+  background-color: #f0f8f5; 
+  border: 2px solid #198754;
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: 'Fira Code', monospace;
+  color: #333;
+  line-height: 1.5;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.instructions h2 {
+  text-align: center;
+  color: #198754;
+  margin-bottom: 15px;
+}
+
+
+
+
+.instructions .green {
+  color: #198754;
+  font-weight: bold;
+}
+
+.instructions .yellow {
+  color: #f0ad4e;
+  font-weight: bold;
+}
+
+.instructions .gray {
+  color: #6c757d;
+  font-weight: bold;
+}
+
+.modal-title{
+  font-weight: bold;
+}
+
+h6{
+  font-weight: bold;
+  color: rgb(68, 175, 128);
+}
+  
+.modal-dialog{
+  padding-top: 0;
+  margin-top: 0;
+  overflow-y: hidden;
+
+}
+
